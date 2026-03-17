@@ -25,7 +25,7 @@ def read_document(
     
     return docs.get(doc_id, "Document not found.")
 
-mcp.tool(
+@mcp.tool(
     name="edit_document",
     description="Edit a document by replacing a string in the documents content with a new string."
 )
